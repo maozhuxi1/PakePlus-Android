@@ -1,0 +1,25 @@
+{
+  "name": "家庭每日计划表",
+  "short_name": "家庭计划",
+  "description": "家庭每日家务、记账、打卡与提醒工作台",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EAF4FC",
+  "theme_color": "#EAF4FC",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
